@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+@media (min-width: 500px){
+    .navigation-bar {
+        height: 120px;
+        background-color: #17786d;
+        font: 40px "Black Ops One", system-ui;
+    }
+    .upper {
+        display: flex;
+        height: 70px;
+        padding: 10px 20px;
+        border-bottom: 2px solid #ae7758;
+    }
+    .lower {
+        height: 40px;
+    }
+    main {
+        background-color: white;
+    }
+    .footer-container {
+        display: flex;
+        height: 150px;
+        background-color: #17786d;
+        font: 20px "Black Ops One", system-ui;
+    }
+    .foot-link {
+    }
+    .container {
+
+    }
+}
