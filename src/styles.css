@@ -87,77 +87,9 @@ header {
             border-image: linear-gradient(to right, #bd9c8c 100%) 2;
         }
     }
-    .splash-screen {
-        display: inline-block;
-        width: 100%;
-        height: 600px;
-        background-image: url('bio-path.png');
-        background-size: cover;
-    }
-    @keyframes slideshow {
-        
-    }
-    .warning {
+    .orange-line {
         height: 40px;
         background-color: #ae7758;
-        font-size: 20px;
-        color: #88634e;
-        padding: 10px 30px 10px 30px;
-        text-align: right;
-    }
-    .q-n-a {
-        display: flex;
-        height: auto;
-        width: 100%;
-        background-color: #bdac8c;
-        color: #ae7758;
-    }
-    .format-box {
-        display: flex;
-        width: 100%;
-        margin: 10px;
-        padding: 0 15% 0 10%;
-        border: #ae7758 solid 2px;
-        border-radius: 10px;
-    }
-    .test {
-        display: inline-block;
-        width: 20%;
-        font-size: 80px;
-        writing-mode: sideways-lr;
-        background-color: #17766b;
-        line-height: 10px;
-    }
-    .info-box {
-        background-color: #dfd5c4;
-        width: 100%;
-        height: 500px;
-        margin: 10% 5% 10% 10%;
-        box-shadow: 20px 20px 0 #11333a;
-    }
-    .example {
-        width: 25%;
-        margin: 10% 0 10% 0;
-        height: 500px;
-        border-radius: 0 40px 40px 0;
-        box-shadow: 20px 20px 0 #11333a;
-        background-image: url('parking-path.png');
-    }
-    .divider {
-        width: auto;
-        border: #ae7758 solid 0px;
-        padding: 20px 30px 20px 30px;
-    }
-    .line {
-        height: 10px;
-        width: 200px;
-        background-image: linear-gradient(to right, #17776c 75%, #11333a 50%);
-    }
-    .question {
-        font-size: 30px;
-    }
-    .answer {
-        font-size: 20px;
     }
     .footer-container {
         display: flex;
