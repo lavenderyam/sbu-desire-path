@@ -30,7 +30,7 @@
 .fancy-text {
     display: inline-block;
     width: 20%;
-    font-size: 80px;
+    font-size: 70px;
     text-shadow: 10px 1px 0 #88634e;
     writing-mode: sideways-rl;
     background-color: rgb(23 120 109 / 0);
@@ -45,6 +45,7 @@
     height: 500px;
     margin: 10% 10% 10% 5%;
     box-shadow: 20px 20px 0 #11333a;
+    font-size: 30px;
 }
 .example {
     width: 25%;
