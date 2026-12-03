@@ -1,3 +1,103 @@
+.headline {
+    display: flex;
+    height: 200px;
+    background-image: url("parking-path.png");
+}
+.sub-headline {
+    width: 25%;
+    margin: 0 0 0 10%;
+    font-size: 50px;
+    background-color: #dfd5c4;
+    color: #11333a;
+    padding: 40px 10px 30px 30px;
+    box-shadow: -20px 0 0 #88634e;
+}
+.map-area {
+    display: flex;
+    height: auto;
+    width: 100%;
+    background-color: #bdac8c;
+    color: #ae7758;
+}
+.format-box {
+    display: flex;
+    width: 100%;
+    margin: 10px;
+    padding: 0 12% 0 10%;
+    border: #ae7758 solid 2px;
+    border-radius: 10px;
+}
+.block-container {
+    width: 100%;
+}
+.flex-container {
+    display: flex;
+    width: 100%;
+}
+.decor-box {
+    width: 10%;
+    height: auto;
+    background-color: #17776c;
+    margin: 5% 5% 0 0;
+}
+.fancy-text {
+    display: inline-block;
+    width: 40%;
+    height: 210px;
+    font-size: 80px;
+    text-shadow: 10px 1px 0 #88634e;
+    background-color: rgb(23 120 109 / 0);
+    border-right: #17786d solid 10px;
+    border-top: #17786d solid 10px;
+    line-height: 10px;
+    margin: 5% 0 5% 0;
+}
+.key-container {
+    width: 20%;
+    height: 200px;
+    background-color: #dfd5c4;
+    box-shadow: 20px 20px 0 #11333a;
+    margin: 5% 0 0 10%;
+    font-size: 20px;
+    padding: 10px 10px 10px 30px;
+    line-height: 0;
+    border-radius: 0 40px 40px 0;
+}
+.title {
+    font-size: 30px;
+}
+.line {
+    height: 10px;
+    width: 200px;
+    background-image: linear-gradient(to right, #17786d 75%, #11333a 50%);
+    margin: 0 0 20px 0;
+}
+.color-square {
+    width: 30px;
+    height: 30px;
+    background-color: #f7a827;
+    margin: 0 0 0 20px;
+    border: #f9c97a outset 2px;
+}
+.thin-box {
+    width: 30px;
+    height: 210px;
+    background-color: #17776c;
+    margin: 5% 0 0 7%;
+}
+#map {
+    position:relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    margin: 0 0 10% 0;
+    box-shadow: 20px 20px 0 #11333a;
+    border-radius: 0 40px 40px 0;
+}
 iframe {
-    width: 100%
+    height: 700px;
+    width: 100%;
+    border: transparent;
+    position: absolute;
+    top:-60px;
 }

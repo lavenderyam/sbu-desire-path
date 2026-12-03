@@ -1,0 +1,101 @@
+.headline {
+    display: flex;
+    height: 200px;
+    background-image: url("SAC-path.png");
+}
+.sub-headline {
+    width: 25%;
+    margin: 0 0 0 10%;
+    font-size: 50px;
+    background-color: #dfd5c4;
+    color: #11333a;
+    padding: 40px 10px 30px 30px;
+    box-shadow: -20px 0 0 #88634e;
+}
+.q-n-a {
+    display: flex;
+    height: auto;
+    width: 100%;
+    background-color: #bdac8c;
+    color: #ae7758;
+}
+.format-box {
+    display: flex;
+    width: 100%;
+    margin: 10px;
+    padding: 0 12% 0 10%;
+    border: #ae7758 solid 2px;
+    border-radius: 10px;
+}
+.fancy-text {
+    display: inline-block;
+    width: 20%;
+    font-size: 80px;
+    text-shadow: 10px 1px 0 #88634e;
+    writing-mode: sideways-rl;
+    background-color: rgb(23 120 109 / 0);
+    border-right: #17786d solid 10px;
+    border-bottom: #17786d solid 10px;
+    line-height: 10px;
+    margin: 10% 0 10% 0;
+}
+.info-box {
+    background-color: #dfd5c4;
+    width: 90%;
+    height: 500px;
+    margin: 10% 10% 10% 5%;
+    box-shadow: 20px 20px 0 #11333a;
+}
+.example {
+    width: 25%;
+    margin: 10% 0 10% 0;
+    height: 500px;
+    border-radius: 40px 0 0 40px;
+    box-shadow: 20px 20px 0 #11333a;
+    background-image: url('ESD-path.png');
+}
+.divider {
+    width: auto;
+    border: #ae7758 solid 0px;
+    padding: 10px 30px 20px 30px;
+}
+.line {
+    height: 10px;
+    width: 200px;
+    background-image: linear-gradient(to right, #17786d 75%, #11333a 50%);
+}
+.question {
+    font-size: 30px;
+}
+.answer {
+    font-size: 20px;
+}
+.photo-gallery {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    height: 600px;
+}
+.photo {
+    border: none;
+    padding: 10px;
+    width: auto;
+    background-size: cover;
+}
+#path-a {
+    background-image: url("bus-path.png");
+}
+#path-b {
+    background-image: url("cs-path.png");
+}
+#path-c {
+    background-image: url("ESD-path.png");
+}
+#path-d {
+    background-image: url("parking-path.png");
+}
+#path-e {
+    background-image: url("rec-path.png");
+}
+#path-f {
+    background-image: url("SAC-path.png");
+}

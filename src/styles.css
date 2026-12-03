@@ -13,9 +13,8 @@ a {
     color: #ae7758;
 }
 header {
-    position: sticky;
+    position: relative;
     top: 0;
-    box-shadow: 0 20px 10px rgb(0 0 0 / 0.2);
 }
 @media (min-width: 500px){
     .pre-header {
