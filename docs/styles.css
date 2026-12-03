@@ -6,6 +6,7 @@ body {
     overflow-x: hidden;
     background-color: #11333a;
     font: 40px "Black Ops One", system-ui;
+    zoom: 90%;
 }
 a {
     display: block;
