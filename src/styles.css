@@ -1,37 +1,183 @@
 body {
-    margin: 0;
+    margin: 0 10% 0 10%;
     padding: 0;
     height: 100%;
-    width: 100%;
+    width: 80%;
     overflow-x: hidden;
+    background-color: #11333a;
+    font: 40px "Black Ops One", system-ui;
+}
+a {
+    display: block;
+    text-decoration: none;
+    color: #ae7758;
+}
+header {
+    position: sticky;
+    top: 0;
+    box-shadow: 0 20px 10px rgb(0 0 0 / 0.2);
 }
 @media (min-width: 500px){
-    .navigation-bar {
+    .pre-header {
         height: 120px;
         background-color: #17786d;
-        font: 40px "Black Ops One", system-ui;
     }
     .upper {
-        display: flex;
         height: 70px;
-        padding: 10px 20px;
-        border-bottom: 2px solid #ae7758;
+        padding: 30px 0 0 30px;
+    }
+    #home-link {
+        color: #ae7758;
+        text-shadow: 2px 1px 0 #88634e, -2px -1px 0 #88634e;
     }
     .lower {
         height: 40px;
+        border-top: 2px solid #ae7758;
     }
-    main {
-        background-color: white;
+    .navigation-bar {
+        display: flex;
+        justify-content: flex-end;
+        height: 40px;
+        background-color: #ae7758;
+        padding: 10px 30px 0 30px;
+    }
+    .nav-option {
+        width: 5%;
+        min-width: 100px;
+        max-width: 150px;
+        font-size: 25px;
+        float: right;
+        text-align: center;
+    }
+    .nav-link {
+        color: #88634e;
+    }
+    .nav-option:hover {
+        animation: appear 100ms ease-in-out forwards;
+    }
+    @keyframes appear {
+        0% {
+            color: #88634e;
+            text-shadow: 1px 1px 0 #bd9c8c;
+            border-bottom: 5px double transparent;
+            border-image: linear-gradient(to right, rgb(23 120 109 / 0) 0% 40%, rgb(189 156 140 / 0.3) 40% 60%, rgb(23 120 109 / 0) 60% 100%) 2;
+        }
+        25% {
+            color: #88634e;
+            text-shadow: 1px 1px 0 #bd9c8c;
+            border-bottom: 5px double transparent;
+            border-image: linear-gradient(to right, rgb(23 120 109 / 0) 0% 30%, rgb(189 156 140 / 0.6) 30% 70%, rgb(23 120 109 / 0) 70% 100%) 2;
+        }
+        50% {
+            color: #88634e;
+            text-shadow: 1px 1px 0 #bd9c8c;
+            border-bottom: 5px double transparent;
+            border-image: linear-gradient(to right, rgb(23 120 109 / 0) 0% 20%, rgb(189 156 140 / 0.8) 20% 80%, rgb(23 120 109 / 0) 80% 100%) 2;
+        }
+        75% {
+            color: #88634e;
+            text-shadow: 1px 1px 0 #bd9c8c;
+            border-bottom: 5px double transparent;
+            border-image: linear-gradient(to right, rgb(23 120 109 / 0) 0% 10%, rgb(189 156 140 / 0.9) 10% 90%, rgb(23 120 109 / 0) 90% 100%) 2;
+        }
+        100% {
+            color: #88634e;
+            text-shadow: 1px 1px 0 #bd9c8c;
+            border-bottom: 5px double transparent;
+            border-image: linear-gradient(to right, #bd9c8c 100%) 2;
+        }
+    }
+    .splash-screen {
+        display: inline-block;
+        width: 100%;
+        height: 600px;
+        background-image: url('bio-path.png');
+        background-size: cover;
+    }
+    @keyframes slideshow {
+        
+    }
+    .warning {
+        height: 40px;
+        background-color: #ae7758;
+        font-size: 20px;
+        color: #88634e;
+        padding: 10px 30px 10px 30px;
+        text-align: right;
+    }
+    .q-n-a {
+        display: flex;
+        height: auto;
+        width: 100%;
+        background-color: #bdac8c;
+        color: #ae7758;
+    }
+    .format-box {
+        display: flex;
+        width: 100%;
+        margin: 10px;
+        padding: 0 15% 0 10%;
+        border: #ae7758 solid 2px;
+        border-radius: 10px;
+    }
+    .test {
+        display: inline-block;
+        width: 20%;
+        font-size: 80px;
+        writing-mode: sideways-lr;
+        background-color: #17766b;
+        line-height: 10px;
+    }
+    .info-box {
+        background-color: #dfd5c4;
+        width: 100%;
+        height: 500px;
+        margin: 10% 5% 10% 10%;
+        box-shadow: 20px 20px 0 #11333a;
+    }
+    .example {
+        width: 25%;
+        margin: 10% 0 10% 0;
+        height: 500px;
+        border-radius: 0 40px 40px 0;
+        box-shadow: 20px 20px 0 #11333a;
+        background-image: url('parking-path.png');
+    }
+    .divider {
+        width: auto;
+        border: #ae7758 solid 0px;
+        padding: 20px 30px 20px 30px;
+    }
+    .line {
+        height: 10px;
+        width: 200px;
+        background-image: linear-gradient(to right, #17776c 75%, #11333a 50%);
+    }
+    .question {
+        font-size: 30px;
+    }
+    .answer {
+        font-size: 20px;
     }
     .footer-container {
         display: flex;
         height: 150px;
         background-color: #17786d;
-        font: 20px "Black Ops One", system-ui;
-    }
-    .foot-link {
+        color: #ae7758;
+        font-size: 18px;
+        padding: 20px 30px 20px 10%;
     }
     .container {
-
+        width: 33%;
+        padding: 0 0 0 30px;
+        display: block;
+    }
+    .heading {
+        font-size: 20px;
+    }
+    #links {
+        display: block;
+        border-left: #ae7758 solid 2px;
+        border-right: #ae7758 solid 2px;
     }
 }
